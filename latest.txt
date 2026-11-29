@@ -7,8 +7,8 @@ Requests go straight from this machine to each provider with your keys; nothing 
 
 nvidia      gpt-oss-20b                basic:F  (not in the provider's model list; ran basic only to confirm the id)
 nvidia      deepseek-v4.1-flash        basic:F  (not in the provider's model list; ran basic only to confirm the id)
-nvidia      glm-5.3-flash              basic:F stream:F tools:F json:F
 groq        gpt-oss-120b               basic:P stream:P tools:P json:P
+nvidia      glm-5.3-flash              basic:F stream:F tools:F json:F
 nvidia      nemotron-3-ultra-550b      basic:F stream:F tools:F json:F
 nvidia      nemotron-3-super-120b      basic:F  (not in the provider's model list; ran basic only to confirm the id)
 groq        gpt-oss-20b                basic:P stream:P tools:P json:P
@@ -23,7 +23,7 @@ PROVIDER    STATUS  MODELS LISTED  CATALOGUE MODELS MISSING  NEW FREE MODELS
 cerebras    no_key  0              0                         0
 groq        ok      11             0                         0
 nvidia      ok      30             4                         0
-openrouter  ok      440            4                         6
+openrouter  ok      439            4                         6
 
 PROVIDER  MODEL                   PASS  WARN  FAIL  SKIP  VERDICT
 groq      gpt-oss-120b            4     0     0     0     ready
