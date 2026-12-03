@@ -22,8 +22,8 @@ Done in 34s, 31 requests.
 PROVIDER    STATUS  MODELS LISTED  CATALOGUE MODELS MISSING  NEW FREE MODELS
 cerebras    no_key  0              0                         0
 groq        ok      11             0                         0
-nvidia      ok      30             4                         0
-openrouter  ok      434            4                         7
+nvidia      ok      31             4                         0
+openrouter  ok      437            4                         7
 
 PROVIDER  MODEL                   PASS  WARN  FAIL  SKIP  VERDICT
 groq      gpt-oss-120b            4     0     0     0     ready
