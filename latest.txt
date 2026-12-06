@@ -12,7 +12,7 @@ nvidia      glm-5.3-flash              basic:F stream:F tools:F json:F
 nvidia      nemotron-3-ultra-550b      basic:F stream:F tools:F json:F
 nvidia      nemotron-3-super-120b      basic:F  (not in the provider's model list; ran basic only to confirm the id)
 groq        gpt-oss-20b                basic:P stream:P tools:P json:P
-groq        qwen3.8-27b                basic:P stream:P tools:P json:-
+groq        qwen3.8-27b                basic:P stream:P tools:P json:P
 nvidia      nemotron-3.5-lightning     basic:F stream:F tools:F json:F
 nvidia      gemma-4-31b                basic:F  (not in the provider's model list; ran basic only to confirm the id)
 nvidia      laguna-xs-2.1              basic:F stream:F tools:F json:F
@@ -22,13 +22,13 @@ Done in 34s, 34 requests.
 PROVIDER    STATUS  MODELS LISTED  CATALOGUE MODELS MISSING  NEW FREE MODELS
 cerebras    no_key  0              0                         0
 groq        ok      11             0                         0
-nvidia      ok      31             4                         0
-openrouter  ok      436            4                         8
+nvidia      ok      32             4                         0
+openrouter  ok      428            4                         8
 
 PROVIDER  MODEL                   PASS  WARN  FAIL  SKIP  VERDICT
 groq      gpt-oss-120b            4     0     0     0     ready
 groq      gpt-oss-20b             4     0     0     0     ready
-groq      qwen3.8-27b             3     0     0     1     ready
+groq      qwen3.8-27b             4     0     0     0     ready
 nvidia    gpt-oss-20b             0     0     1     0     fix catalogue id
 nvidia    deepseek-v4.1-flash     0     0     1     0     fix catalogue id
 nvidia    glm-5.3-flash           0     0     4     0     needs work
