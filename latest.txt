@@ -23,7 +23,7 @@ PROVIDER    STATUS  MODELS LISTED  CATALOGUE MODELS MISSING  NEW FREE MODELS
 cerebras    no_key  0              0                         0
 groq        ok      11             0                         0
 nvidia      ok      33             4                         0
-openrouter  ok      458            4                         10
+openrouter  ok      457            4                         10
 
 PROVIDER  MODEL                   PASS  WARN  FAIL  SKIP  VERDICT
 groq      gpt-oss-120b            4     0     0     0     ready
@@ -44,7 +44,7 @@ Notes:
   FAIL nvidia/glm-5.3-flash basic: HTTP 403: 
   FAIL nvidia/glm-5.3-flash stream: HTTP 403: 
   FAIL nvidia/glm-5.3-flash tools: HTTP 403: 
-  FAIL nvidia/glm-5.3-flash json: HTTP 403: 
+  FAIL nvidia/glm-5.3-flash json: HTTP 502: 
   FAIL nvidia/nemotron-3-ultra-550b basic: HTTP 403: 
   FAIL nvidia/nemotron-3-ultra-550b stream: HTTP 403: 
   FAIL nvidia/nemotron-3-ultra-550b tools: HTTP 403: 
