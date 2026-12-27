@@ -1,7 +1,7 @@
 {
   "mangoman_version": "0.1.0-dev",
   "catalogue": "seed-2026-10-20.1",
-  "started": "2026-12-26T08:51:08.058342949Z",
+  "started": "2026-12-27T09:03:14.844586697Z",
   "duration": "34s",
   "requests": 31,
   "providers": [
@@ -39,57 +39,57 @@
               "case": "basic",
               "status": "pass",
               "http": 200,
-              "latency_ms": 288,
+              "latency_ms": 297,
               "rate_headers": {
                 "x-ratelimit-limit-requests": "100",
                 "x-ratelimit-limit-tokens": "8000",
                 "x-ratelimit-remaining-requests": "99",
-                "x-ratelimit-remaining-tokens": "7450",
+                "x-ratelimit-remaining-tokens": "7525",
                 "x-ratelimit-reset-requests": "14m24s",
-                "x-ratelimit-reset-tokens": "4.125s"
+                "x-ratelimit-reset-tokens": "3.562s"
               }
             },
             {
               "case": "stream",
               "status": "pass",
               "http": 200,
-              "latency_ms": 271,
-              "first_output_ms": 257,
+              "latency_ms": 112,
+              "first_output_ms": 103,
               "rate_headers": {
                 "x-ratelimit-limit-requests": "100",
                 "x-ratelimit-limit-tokens": "8000",
                 "x-ratelimit-remaining-requests": "98",
-                "x-ratelimit-remaining-tokens": "7440",
+                "x-ratelimit-remaining-tokens": "7540",
                 "x-ratelimit-reset-requests": "28m48s",
-                "x-ratelimit-reset-tokens": "4.2s"
+                "x-ratelimit-reset-tokens": "3.45s"
               }
             },
             {
               "case": "tools",
               "status": "pass",
               "http": 200,
-              "latency_ms": 278,
+              "latency_ms": 125,
               "rate_headers": {
                 "x-ratelimit-limit-requests": "100",
                 "x-ratelimit-limit-tokens": "8000",
                 "x-ratelimit-remaining-requests": "97",
-                "x-ratelimit-remaining-tokens": "7819",
+                "x-ratelimit-remaining-tokens": "7487",
                 "x-ratelimit-reset-requests": "43m12s",
-                "x-ratelimit-reset-tokens": "1.357s"
+                "x-ratelimit-reset-tokens": "3.847s"
               }
             },
             {
               "case": "json",
               "status": "pass",
               "http": 200,
-              "latency_ms": 297,
+              "latency_ms": 201,
               "rate_headers": {
                 "x-ratelimit-limit-requests": "100",
                 "x-ratelimit-limit-tokens": "8000",
                 "x-ratelimit-remaining-requests": "96",
-                "x-ratelimit-remaining-tokens": "7832",
+                "x-ratelimit-remaining-tokens": "7820",
                 "x-ratelimit-reset-requests": "57m36s",
-                "x-ratelimit-reset-tokens": "1.26s"
+                "x-ratelimit-reset-tokens": "1.349s"
               }
             }
           ]
@@ -103,57 +103,57 @@
               "case": "basic",
               "status": "pass",
               "http": 200,
-              "latency_ms": 102,
+              "latency_ms": 94,
               "rate_headers": {
                 "x-ratelimit-limit-requests": "100",
                 "x-ratelimit-limit-tokens": "8000",
                 "x-ratelimit-remaining-requests": "99",
-                "x-ratelimit-remaining-tokens": "7708",
+                "x-ratelimit-remaining-tokens": "7673",
                 "x-ratelimit-reset-requests": "14m24s",
-                "x-ratelimit-reset-tokens": "2.19s"
+                "x-ratelimit-reset-tokens": "2.452s"
               }
             },
             {
               "case": "stream",
               "status": "pass",
               "http": 200,
-              "latency_ms": 174,
-              "first_output_ms": 163,
+              "latency_ms": 254,
+              "first_output_ms": 244,
               "rate_headers": {
                 "x-ratelimit-limit-requests": "100",
                 "x-ratelimit-limit-tokens": "8000",
                 "x-ratelimit-remaining-requests": "98",
-                "x-ratelimit-remaining-tokens": "7697",
+                "x-ratelimit-remaining-tokens": "7870",
                 "x-ratelimit-reset-requests": "28m48s",
-                "x-ratelimit-reset-tokens": "2.272s"
+                "x-ratelimit-reset-tokens": "975ms"
               }
             },
             {
               "case": "tools",
               "status": "pass",
               "http": 200,
-              "latency_ms": 277,
+              "latency_ms": 248,
               "rate_headers": {
                 "x-ratelimit-limit-requests": "100",
                 "x-ratelimit-limit-tokens": "8000",
                 "x-ratelimit-remaining-requests": "97",
-                "x-ratelimit-remaining-tokens": "7810",
+                "x-ratelimit-remaining-tokens": "7817",
                 "x-ratelimit-reset-requests": "43m12s",
-                "x-ratelimit-reset-tokens": "1.425s"
+                "x-ratelimit-reset-tokens": "1.372s"
               }
             },
             {
               "case": "json",
               "status": "pass",
               "http": 200,
-              "latency_ms": 186,
+              "latency_ms": 286,
               "rate_headers": {
                 "x-ratelimit-limit-requests": "100",
                 "x-ratelimit-limit-tokens": "8000",
                 "x-ratelimit-remaining-requests": "96",
-                "x-ratelimit-remaining-tokens": "7818",
+                "x-ratelimit-remaining-tokens": "7825",
                 "x-ratelimit-reset-requests": "57m36s",
-                "x-ratelimit-reset-tokens": "1.365s"
+                "x-ratelimit-reset-tokens": "1.312s"
               }
             }
           ]
@@ -168,7 +168,7 @@
               "status": "skip",
               "detail": "rate limited",
               "http": 429,
-              "latency_ms": 34,
+              "latency_ms": 26,
               "rate_headers": {
                 "x-ratelimit-limit-requests": "100",
                 "x-ratelimit-limit-tokens": "8000",
@@ -201,7 +201,7 @@
         "status": "pass",
         "detail": "HTTP 404: The model `mangoman-conformance-no-such-model` does not exis...",
         "http": 404,
-        "latency_ms": 23
+        "latency_ms": 22
       },
       "rate_headers_seen": {
         "x-ratelimit-limit-requests": "100",
@@ -270,7 +270,7 @@
               "status": "fail",
               "detail": "HTTP 410: ",
               "http": 410,
-              "latency_ms": 13
+              "latency_ms": 16
             }
           ]
         },
@@ -299,28 +299,28 @@
               "status": "fail",
               "detail": "HTTP 403: ",
               "http": 403,
-              "latency_ms": 33
+              "latency_ms": 34
             },
             {
               "case": "stream",
               "status": "fail",
               "detail": "HTTP 403: ",
               "http": 403,
-              "latency_ms": 32
+              "latency_ms": 49
             },
             {
               "case": "tools",
               "status": "fail",
               "detail": "HTTP 403: ",
               "http": 403,
-              "latency_ms": 28
+              "latency_ms": 34
             },
             {
               "case": "json",
               "status": "fail",
               "detail": "HTTP 403: ",
               "http": 403,
-              "latency_ms": 31
+              "latency_ms": 32
             }
           ]
         },
@@ -334,28 +334,28 @@
               "status": "fail",
               "detail": "HTTP 403: ",
               "http": 403,
-              "latency_ms": 30
+              "latency_ms": 32
             },
             {
               "case": "stream",
               "status": "fail",
               "detail": "HTTP 403: ",
               "http": 403,
-              "latency_ms": 30
+              "latency_ms": 34
             },
             {
               "case": "tools",
               "status": "fail",
               "detail": "HTTP 403: ",
               "http": 403,
-              "latency_ms": 36
+              "latency_ms": 32
             },
             {
               "case": "json",
               "status": "fail",
               "detail": "HTTP 403: ",
               "http": 403,
-              "latency_ms": 29
+              "latency_ms": 36
             }
           ]
         },
@@ -370,7 +370,7 @@
               "status": "fail",
               "detail": "HTTP 410: ",
               "http": 410,
-              "latency_ms": 12
+              "latency_ms": 15
             }
           ]
         },
@@ -384,28 +384,28 @@
               "status": "fail",
               "detail": "HTTP 403: ",
               "http": 403,
-              "latency_ms": 28
+              "latency_ms": 33
             },
             {
               "case": "stream",
               "status": "fail",
               "detail": "HTTP 403: ",
               "http": 403,
-              "latency_ms": 28
+              "latency_ms": 45
             },
             {
               "case": "tools",
               "status": "fail",
               "detail": "HTTP 403: ",
               "http": 403,
-              "latency_ms": 29
+              "latency_ms": 34
             },
             {
               "case": "json",
               "status": "fail",
               "detail": "HTTP 403: ",
               "http": 403,
-              "latency_ms": 31
+              "latency_ms": 32
             }
           ]
         },
@@ -420,7 +420,7 @@
               "status": "fail",
               "detail": "HTTP 410: ",
               "http": 410,
-              "latency_ms": 13
+              "latency_ms": 16
             }
           ]
         },
@@ -434,28 +434,28 @@
               "status": "fail",
               "detail": "HTTP 403: ",
               "http": 403,
-              "latency_ms": 27
+              "latency_ms": 31
             },
             {
               "case": "stream",
               "status": "fail",
               "detail": "HTTP 403: ",
               "http": 403,
-              "latency_ms": 29
+              "latency_ms": 33
             },
             {
               "case": "tools",
               "status": "fail",
               "detail": "HTTP 403: ",
               "http": 403,
-              "latency_ms": 27
+              "latency_ms": 46
             },
             {
               "case": "json",
               "status": "fail",
               "detail": "HTTP 403: ",
               "http": 403,
-              "latency_ms": 29
+              "latency_ms": 31
             }
           ]
         }
@@ -465,14 +465,14 @@
         "status": "pass",
         "detail": "HTTP 404: 404 page not found",
         "http": 404,
-        "latency_ms": 12
+        "latency_ms": 16
       }
     },
     {
       "id": "openrouter",
       "name": "OpenRouter (free models)",
       "status": "ok",
-      "listed_models": 459,
+      "listed_models": 464,
       "listed_model_ids": [
         "aion-labs/aion-2.0",
         "aion-labs/aion-3.0",
@@ -532,6 +532,7 @@
         "deepseek/deepseek-v3.1-terminus",
         "deepseek/deepseek-v3.2",
         "deepseek/deepseek-v3.2-exp",
+        "deepseek/deepseek-v3.2:tee",
         "deepseek/deepseek-v4-flash",
         "deepseek/deepseek-v4-flash-0731",
         "deepseek/deepseek-v4-flash-0731:batch",
@@ -627,6 +628,7 @@
         "meta/muse-ember",
         "meta/muse-ember-1.1",
         "meta/muse-glimmer-1.5",
+        "meta/muse-glimmer-1.5:tee",
         "meta/muse-glimmer-30b",
         "meta/muse-glimmer-30b:batch",
         "meta/muse-spark-1.1",
@@ -655,6 +657,7 @@
         "mistralai/mistral-medium-3-5",
         "mistralai/mistral-medium-3-5:batch",
         "mistralai/mistral-nemo",
+        "mistralai/mistral-nemo:tee",
         "mistralai/mistral-small-24b-instruct-2501",
         "mistralai/mistral-small-2603",
         "mistralai/mistral-small-2603:batch",
@@ -671,7 +674,6 @@
         "moonshotai/kimi-k3.1-pro:tee",
         "moonshotai/kimi-k3.2-flash",
         "moonshotai/kimi-k3:batch",
-        "moonshotai/kimi-k3:tee",
         "morph/morph-v3-fast",
         "morph/morph-v3-large",
         "morph/morph-v3-large:batch",
@@ -760,6 +762,7 @@
         "openai/gpt-chat-latest",
         "openai/gpt-oss-120b",
         "openai/gpt-oss-120b:batch",
+        "openai/gpt-oss-120b:tee",
         "openai/gpt-oss-20b",
         "openai/gpt-oss-20b:batch",
         "openai/gpt-oss-safeguard-20b",
@@ -790,14 +793,17 @@
         "qwen/qwen3-235b-a22b-2507",
         "qwen/qwen3-30b-a3b",
         "qwen/qwen3-30b-a3b-instruct-2507",
+        "qwen/qwen3-30b-a3b-instruct-2507:tee",
         "qwen/qwen3-32b",
         "qwen/qwen3-coder",
         "qwen/qwen3-coder-30b-a3b-instruct",
         "qwen/qwen3-coder-flash",
         "qwen/qwen3-coder-next",
+        "qwen/qwen3-coder-next:tee",
         "qwen/qwen3-next-80b-a3b-instruct",
         "qwen/qwen3-vl-235b-a22b-instruct",
         "qwen/qwen3-vl-30b-a3b-instruct",
+        "qwen/qwen3-vl-30b-a3b-instruct:tee",
         "qwen/qwen3-vl-8b-instruct",
         "qwen/qwen3.5-122b-a10b",
         "qwen/qwen3.5-27b",
@@ -918,7 +924,6 @@
         "~google/gemini-neon-latest",
         "~google/gemini-pro-latest",
         "~moonshotai/kimi-latest",
-        "~moonshotai/kimi-latest:tee",
         "~moonshotai/kimi-pro-latest",
         "~moonshotai/kimi-pro-latest:tee",
         "~openai/gpt-astra-latest",
